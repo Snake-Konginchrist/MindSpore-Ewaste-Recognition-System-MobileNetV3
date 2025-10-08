@@ -140,7 +140,10 @@ The system is designed to work with electronic waste image datasets containing v
 
 ### Data Preparation
 
-1. Download dataset: [Baidu Netdisk Link](https://pan.baidu.com/s/14GTB3pxmQ-c0dcADk1cH3A) (Extraction Code: fasf)
+1. Download dataset: 
+   - [Baidu Netdisk Link](https://pan.baidu.com/s/14GTB3pxmQ-c0dcADk1cH3A) (Extraction Code: fasf)
+   - [China Mobile Cloud Disk](https://caiyun.139.com/w/i/2qidXS8iXbYbc) (Extraction Code: eofw)
+   - [Google Drive Link](https://drive.google.com/file/d/1y82B-ku6eNrhaJuCihO42mE2QYYEaLbs/view?usp=drive_link)
 2. Extract to project root directory, maintaining the following structure:
    ```
    datasets/

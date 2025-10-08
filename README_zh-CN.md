@@ -65,7 +65,10 @@ uv sync
 
 ### 数据准备
 
-1. 下载数据集：[百度网盘链接](https://pan.baidu.com/s/14GTB3pxmQ-c0dcADk1cH3A) (提取码: fasf)
+1. 下载数据集：
+   - [百度网盘链接](https://pan.baidu.com/s/14GTB3pxmQ-c0dcADk1cH3A) (提取码: fasf)
+   - [中国移动云盘](https://caiyun.139.com/w/i/2qidXS8iXbYbc) (提取码: eofw)
+   - [Google Drive链接](https://drive.google.com/file/d/1y82B-ku6eNrhaJuCihO42mE2QYYEaLbs/view?usp=drive_link)
 2. 解压到项目根目录，保持以下目录结构：
    ```
    datasets/
